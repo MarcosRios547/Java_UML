@@ -1,0 +1,9 @@
+<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><element><id>UMLClass</id><coordinates><x>160</x><y>70</y><w>210</w><h>190</h></coordinates><panel_attributes>class Cancion {                                   
+- String titulo                                     
+- Artista artista                                  
+}                                                             </panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>170</x><y>340</y><w>210</w><h>190</h></coordinates><panel_attributes>class Reproductor {                          
++ void reproducir(Cancion c)           
+}                                                             </panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>490</x><y>80</y><w>210</w><h>190</h></coordinates><panel_attributes>class Artista {                                       
+- String nombre                                  
+- String genero                                   
+}                                                              </panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>360</x><y>160</y><w>150</w><h>30</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>130;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>250</x><y>250</y><w>30</w><h>110</h></coordinates><panel_attributes>lt=&lt;..</panel_attributes><additional_attributes>10;10;10;90</additional_attributes></element></diagram>

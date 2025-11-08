@@ -1,0 +1,9 @@
+<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><element><id>UMLClass</id><coordinates><x>100</x><y>70</y><w>260</w><h>190</h></coordinates><panel_attributes>class GeneradorQR {                                           
++ void generar(String valor, Usuario usuario) 
+}                                                                              </panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>340</x><y>350</y><w>210</w><h>190</h></coordinates><panel_attributes>class Usuario {                                    
+- String nombre                                 
+- String email                                     
+}                                                               </panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>580</x><y>70</y><w>210</w><h>190</h></coordinates><panel_attributes>class CodigoQR {                                
+- String valor                                      
+- Usuario usuario                              
+}                                                              </panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>350</x><y>150</y><w>250</w><h>30</h></coordinates><panel_attributes>lt=&lt;..</panel_attributes><additional_attributes>230;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>540</x><y>250</y><w>60</w><h>120</h></coordinates><panel_attributes>lt=&lt;&lt;.</panel_attributes><additional_attributes>10;100;40;10</additional_attributes></element></diagram>

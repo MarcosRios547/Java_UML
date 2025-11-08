@@ -1,0 +1,13 @@
+<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><element><id>UMLClass</id><coordinates><x>130</x><y>80</y><w>210</w><h>190</h></coordinates><panel_attributes>class Computadora {                          
+  - String marca                                       
+  - String numeroSerie                           
+  - PlacaMadre placa                              
+}                                                            </panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>130</x><y>350</y><w>210</w><h>190</h></coordinates><panel_attributes>class Propietario {                            
+  - String nombre                                 
+  - String dni                                          
+  - Computadora computadora          
+}                                                            </panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>530</x><y>80</y><w>210</w><h>190</h></coordinates><panel_attributes>class PlacaMadre {                             
+  - String modelo                                   
+  - String chipset                                   
+}                                                          </panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>330</x><y>150</y><w>220</w><h>30</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;&lt;-</panel_attributes><additional_attributes>200;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>210</x><y>260</y><w>130</w><h>110</h></coordinates><panel_attributes>lt=&lt;.&gt;
+&lt;&lt;someStereotype&gt;&gt;</panel_attributes><additional_attributes>10;10;10;90</additional_attributes></element></diagram>

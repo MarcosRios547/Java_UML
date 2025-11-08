@@ -1,0 +1,13 @@
+<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><element><id>UMLClass</id><coordinates><x>90</x><y>90</y><w>210</w><h>190</h></coordinates><panel_attributes>class Vehiculo {                                  
+- String patente                                  
+- String modelo                                  
+- Motor motor                                    
+}                                                            </panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>510</x><y>90</y><w>210</w><h>190</h></coordinates><panel_attributes>class Conductor {                             
+- String nombre                               
+- String licencia                                
+- Vehiculo vehiculo                          
+}                                                            </panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>70</x><y>370</y><w>210</w><h>190</h></coordinates><panel_attributes>class Motor {                                     
+- String tipo                                       
+- String numeroSerie                       
+}                                                            </panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>170</x><y>270</y><w>30</w><h>120</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;&lt;-</panel_attributes><additional_attributes>10;100;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>290</x><y>160</y><w>240</w><h>40</h></coordinates><panel_attributes>lt=&lt;.&gt;
+&lt;&lt;someStereotype&gt;&gt;</panel_attributes><additional_attributes>10;20;220;20</additional_attributes></element></diagram>
